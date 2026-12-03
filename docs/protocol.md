@@ -21,9 +21,12 @@ A method or event that changes shape bumps the protocol version.
 ## Errors
 
 Outpost answers a failed call with a JSON-RPC error whose `data.reason` is a
-stable string. Moonraker wraps that error as the `data` of its own, so a
-front-end finds it at `error.data.data.reason`. `message` is diagnostic English
-and is not meant for display.
+stable string. Over Moonraker's websocket, Moonraker wraps that error as the
+`data` of its own error, code 424 and message "Agent outpost RPC error", so a
+front-end finds it at `error.data.data.reason`. Moonraker's HTTP endpoint
+`POST /server/extensions/request` drops the wrapped error and returns only the
+424, so call Outpost over the websocket. `message` is diagnostic English and is
+not meant for display.
 
 | `reason` | Meaning |
 | --- | --- |
