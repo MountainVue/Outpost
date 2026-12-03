@@ -36,3 +36,7 @@ python -m unittest discover -s tests -t .
 
 The tests run on any OS; the camera tests use a simulated camera built from a
 real camera's `v4l2-ctl --list-ctrls-menus` output.
+
+## License
+
+[GNU GPLv3](LICENSE).

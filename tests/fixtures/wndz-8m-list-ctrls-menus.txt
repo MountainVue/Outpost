@@ -1,0 +1,27 @@
+
+User Controls
+
+                     brightness 0x00980900 (int)    : min=-64 max=64 step=1 default=0 value=0 flags=has-min-max
+                       contrast 0x00980901 (int)    : min=0 max=100 step=1 default=40 value=40 flags=has-min-max
+                     saturation 0x00980902 (int)    : min=0 max=100 step=1 default=64 value=64 flags=has-min-max
+                            hue 0x00980903 (int)    : min=-180 max=180 step=1 default=0 value=0 flags=has-min-max
+        white_balance_automatic 0x0098090c (bool)   : default=1 value=1
+                          gamma 0x00980910 (int)    : min=100 max=500 step=1 default=300 value=300 flags=has-min-max
+                           gain 0x00980913 (int)    : min=0 max=128 step=1 default=64 value=64 flags=has-min-max
+           power_line_frequency 0x00980918 (menu)   : min=0 max=2 default=1 value=1 (50 Hz)
+                                0: Disabled
+                                1: 50 Hz
+                                2: 60 Hz
+      white_balance_temperature 0x0098091a (int)    : min=2800 max=6500 step=10 default=4600 value=4600 flags=inactive, has-min-max
+                      sharpness 0x0098091b (int)    : min=0 max=100 step=1 default=90 value=90 flags=has-min-max
+         backlight_compensation 0x0098091c (int)    : min=0 max=2 step=1 default=0 value=0 flags=has-min-max
+
+Camera Controls
+
+                  auto_exposure 0x009a0901 (menu)   : min=0 max=3 default=3 value=3 (Aperture Priority Mode)
+                                1: Manual Mode
+                                3: Aperture Priority Mode
+         exposure_time_absolute 0x009a0902 (int)    : min=50 max=10000 step=1 default=166 value=166 flags=inactive, has-min-max
+     exposure_dynamic_framerate 0x009a0903 (bool)   : default=0 value=0
+                 focus_absolute 0x009a090a (int)    : min=0 max=800 step=1 default=68 value=68 flags=inactive, has-min-max
+     focus_automatic_continuous 0x009a090c (bool)   : default=1 value=1
